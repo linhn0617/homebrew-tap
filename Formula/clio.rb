@@ -1,28 +1,28 @@
 class Clio < Formula
   desc "Local full-text search over Claude Code, Codex and Antigravity history"
   homepage "https://github.com/linhn0617/clio"
-  version "0.30.0"
+  version "0.31.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/linhn0617/clio/releases/download/v0.30.0/clio-darwin-arm64"
-      sha256 "3ecc3f56ff810cb0dc44c7559556f860dc8841db0eb3fd144d6d0117d5cd5e30"
+      url "https://github.com/linhn0617/clio/releases/download/v0.31.0/clio-darwin-arm64"
+      sha256 "fdd50d9157584530ded05ee2556549e3d371a08d43af260de523350d1887ad92"
     end
     on_intel do
-      url "https://github.com/linhn0617/clio/releases/download/v0.30.0/clio-darwin-amd64"
-      sha256 "c421805a2efeb3f58a808c055ac53d80f4ad56c72dbe1efe1a05f558b40941cf"
+      url "https://github.com/linhn0617/clio/releases/download/v0.31.0/clio-darwin-amd64"
+      sha256 "a8802b7511662e8f87dc6d1e937785d5cbf42d0be52dd1c0e1311dc8bc6d2ab3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/linhn0617/clio/releases/download/v0.30.0/clio-linux-arm64"
-      sha256 "44c6da316286bc13bfeb8526813ac0f6c1c52480d2bce0c5d1c58c5dd5cf8d33"
+      url "https://github.com/linhn0617/clio/releases/download/v0.31.0/clio-linux-arm64"
+      sha256 "09c897988a1e06d813891750a2261d46066aa537766bd7f12f083556ebe7da3d"
     end
     on_intel do
-      url "https://github.com/linhn0617/clio/releases/download/v0.30.0/clio-linux-amd64"
-      sha256 "ff07c9c77e13d710a21f7cc0821dbd8c45210f56740f19f778447395bfd30def"
+      url "https://github.com/linhn0617/clio/releases/download/v0.31.0/clio-linux-amd64"
+      sha256 "b990d9fef94b33cab4262b3f7d85e65184a4fc89aeadceb75b00b3c37ecdc6ea"
     end
   end
 
